@@ -18,7 +18,7 @@ Redes: [![Instagram](https://img.shields.io/badge/--0D1117?style=flat-square&log
 guigumi@nobara
   🐧  Nobara Linux 44
   🖥️  KDE Plasma 6.7.5
-  🧠  12th Gen Intel(R) Core(TM) i5-1235U (4+8) @ 4.40 GHz
+  🧠  i5-1235U (4+8) @ 4.40 GHz
   🎮  Intel Iris Xe Graphics @ 1.20 GHz
   💾  8 GB [RAM]
 ```
