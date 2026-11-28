@@ -1,31 +1,36 @@
 <div align="center">
-  <h1>Ayoooooo 💚</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=700&height=45&lines=Sempre+jogando+e+escutando+musica;Construindo+meus+projetos;Opensource+sempre+e+a+primeira+op%C3%A7%C3%A3o" alt="Sempre jogando e escutando musica · Construindo meus projetos · Opensource sempre e a primeira opção" />
-  <br /><br />
-  <a href="https://lunagg.com.br"><img src="https://img.shields.io/badge/lunagg.com.br-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22C55E" alt="Website" /></a>
-  <a href="https://discord.com/oauth2/authorize?client_id=1318004374123053167"><img src="https://img.shields.io/badge/Adicionar_Bot-0D1117?style=for-the-badge&logo=discord&logoColor=22C55E" alt="Adicionar Bot" /></a>
+  <img src="./assets/header.svg" width="100%" alt="✧GuiGumi✧" />
+  <br />
+  <a href="https://lunagg.com.br"><img src="https://img.shields.io/badge/lunagg.com.br-0D1117?style=flat&logo=googlechrome&logoColor=38BDF8" alt="Website" /></a>
+  <a href="https://discord.com/oauth2/authorize?client_id=1318004374123053167"><img src="https://img.shields.io/badge/Adicionar_Bot-0D1117?style=flat&logo=discord&logoColor=38BDF8" alt="Adicionar Bot" /></a>
 </div>
 
 ## ✦ Sobre
 
-Amo jogos e musicas, estudo design e faço meus projetos quando livre.
+- Amo Vtubers e tento ser uma
+- Jogo todo tipo de jogo
+- Sempre escutando musica
+- INFP-T ・ BI ・ 🇧🇷
 
-Redes: [![Instagram](https://img.shields.io/badge/--0D1117?style=flat-square&logo=instagram&logoColor=22C55E)](https://www.instagram.com/guigumi.xp/) [![X](https://img.shields.io/badge/--0D1117?style=flat-square&logo=x&logoColor=22C55E)](https://x.com/guigumi)
+Redes: [![Instagram](https://img.shields.io/badge/--0D1117?style=flat&logo=instagram&logoColor=38BDF8)](https://www.instagram.com/guigumi.xp/) [![X](https://img.shields.io/badge/--0D1117?style=flat&logo=x&logoColor=38BDF8)](https://x.com/guigumi) [![Steam](https://img.shields.io/badge/--0D1117?style=flat&logo=steam&logoColor=38BDF8)](https://steamcommunity.com/id/Guigumi/)
 
 ## ✦ Specs
 
 ```text
-guigumi@nobara
-  🐧  Nobara Linux 44
-  🖥️  KDE Plasma 6.7.5
-  🧠  i5-1235U (4+8) @ 4.40 GHz
-  🎮  Intel Iris Xe Graphics @ 1.20 GHz
-  💾  8 GB [RAM]
+guigumi@Fedora
+  OS: Fedora
+  CPU: Intel Core i5-1235U
+  GPU: Intel Iris Xe Graphics (Integrated)
+  RAM: 8 GB
+
+  Keyboard: Akko tac75 HE
+  Mouse: Delux m900 Pro
+  Mic: Fifine Ampligame A6v
+  Audio: KZ EDC PRO & Fifine H9
 ```
 
----
+> 🩵 **Nota:** O bot e os projetos estão sempre em desenvolvimento conforme vou aprendendo coisas novas.
 
 <div align="center">
-  <p>⚠️ <strong>Nota:</strong> O bot e os projetos estão sempre em desenvolvimento conforme vou aprendendo coisas novas.</p>
-  <sub>Feito com 💚 por Guigumi</sub>
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </div>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 852 90" width="852" height="90" overflow="hidden" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="wave-grad-bottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="45%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <style>
+      .wave-back {
+        opacity: 0.35;
+        animation: wave-slide-rev 24s linear infinite;
+      }
+      .wave-front {
+        animation: wave-slide 16s linear infinite;
+      }
+      @keyframes wave-slide {
+        from { transform: translateX(0); }
+        to { transform: translateX(-852px); }
+      }
+      @keyframes wave-slide-rev {
+        from { transform: translateX(-852px); }
+        to { transform: translateX(0); }
+      }
+    </style>
+  </defs>
+  <path
+    class="wave-back"
+    d="M0,90 L1704,90 L1704,32 C1562,48 1420,48 1278,32 C1136,16 994,16 852,32 C710,48 568,48 426,32 C284,16 142,16 0,32 Z"
+    fill="url(#wave-grad-bottom)"
+  />
+  <path
+    class="wave-front"
+    d="M0,90 L1704,90 L1704,30 C1562,48 1420,48 1278,30 C1136,12 994,12 852,30 C710,48 568,48 426,30 C284,12 142,12 0,30 Z"
+    fill="url(#wave-grad-bottom)"
+  />
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 852 130" width="852" height="130" overflow="hidden" role="img" aria-label="✧GuiGumi✧">
+  <defs>
+    <linearGradient id="wave-grad-top" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="55%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <style>
+      .wave-back {
+        opacity: 0.35;
+        animation: wave-slide-rev 24s linear infinite;
+      }
+      .wave-front {
+        animation: wave-slide 16s linear infinite;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 38px;
+        font-weight: 600;
+        fill: #0c4a6e;
+        opacity: 0;
+        animation: fadeIn 0.9s ease-out forwards;
+      }
+      @keyframes wave-slide {
+        from { transform: translateX(0); }
+        to { transform: translateX(-852px); }
+      }
+      @keyframes wave-slide-rev {
+        from { transform: translateX(-852px); }
+        to { transform: translateX(0); }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(4px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+  <path
+    class="wave-back"
+    d="M0,0 L1704,0 L1704,98 C1562,80 1420,80 1278,98 C1136,116 994,116 852,98 C710,80 568,80 426,98 C284,116 142,116 0,98 Z"
+    fill="url(#wave-grad-top)"
+  />
+  <path
+    class="wave-front"
+    d="M0,0 L1704,0 L1704,96 C1562,76 1420,76 1278,96 C1136,116 994,116 852,96 C710,76 568,76 426,96 C284,116 142,116 0,96 Z"
+    fill="url(#wave-grad-top)"
+  />
+  <text x="50%" y="54" text-anchor="middle" dominant-baseline="central" class="title">✧GuiGumi✧</text>
+</svg>
