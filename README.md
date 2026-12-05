@@ -17,10 +17,9 @@ Redes: [![Instagram](https://img.shields.io/badge/--0D1117?style=flat&logo=insta
 ## ✦ Specs
 
 ```text
-guigumi@Fedora
-  OS: Fedora
-  CPU: Intel Core i5-1235U
-  GPU: Intel Iris Xe Graphics (Integrated)
+guigumi@cachyos
+  CPU: Intel Core i5-8250U
+  GPU: Intel graphics  UHD 820
   RAM: 8 GB
 
   Keyboard: Akko tac75 HE
